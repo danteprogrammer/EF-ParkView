@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@android:color/black"
+    tools:context=".ReproductorHorizontal">
+
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/cameraPreviewHorizontal"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="8"
+        app:scaleType="fillCenter" />
+
+
+    <LinearLayout
+        android:id="@+id/controls_horizontal_layout"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="2"
+        android:background="#222222"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:gravity="top|center_horizontal">
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginVertical="12dp"
+            android:background="@drawable/button_selector"
+            android:text="←"
+            android:textSize="24sp"
+            android:textColor="@color/button_blue"
+            android:textStyle="bold"
+            android:padding="0dp"
+            android:textAllCaps="false"
+            android:tooltipText="Volver a vista vertical"
+            />
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#444444"
+            android:layout_marginBottom="16dp"/>
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_play_horizontal"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginVertical="8dp"
+            android:background="@drawable/button_selector"
+            android:text="▶"
+            android:textSize="18sp"
+            android:textColor="@color/button_blue"
+            android:padding="0dp"
+            android:textAllCaps="false"
+            android:tooltipText="Reproducir"
+            />
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_pause_horizontal"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginVertical="8dp"
+            android:background="@drawable/button_selector"
+            android:text="⏸"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:padding="0dp"
+            android:textAllCaps="false"
+            android:tooltipText="Pausar"
+            />
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_mute_horizontal"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginVertical="8dp"
+            android:background="@drawable/button_selector"
+            android:text="🔇"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:padding="0dp"
+            android:textAllCaps="false"
+            android:tooltipText="Silenciar"
+            />
+
+    </LinearLayout>
+
+</LinearLayout>
